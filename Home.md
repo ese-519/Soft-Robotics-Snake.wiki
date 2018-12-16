@@ -16,5 +16,6 @@ The fabrication part involves designing and experimenting with a range of 3d  pr
 The hardware part involves a microcontroller and designing the circuits for mosfets, solenoids. potentiometers, pump and pressure transducers.
 The assembly of solenoids and pump is as follows:
 
+![Figure.1](https://drive.google.com/file/d/0BzP0Ga-8lvpOUWxhME9IamxkRGtqNWpCd3BMSDFzOHNLZFBj/view?usp=sharing)
 
 The software part involves writing the software to control the mosfets which in turn control the solenoids connected to each of the actuators, take reading from potentiometers to control the movement of soft actuators, and read the pressure sensor to control the actuators without human interaction.
