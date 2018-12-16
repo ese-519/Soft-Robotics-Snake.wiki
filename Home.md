@@ -12,8 +12,6 @@ A pump
 1 potentiometer for each actuator
 1 pressure transducer
 
-![Figure.1](https://drive.google.com/file/d/0BzP0Ga-8lvpOUWxhME9IamxkRGtqNWpCd3BMSDFzOHNLZFBj/view?usp=sharing)
-
 The fabrication part involves designing and experimenting with a range of 3d  printed molds for fabricating the soft actuator. We came up with 2 different designs with varying sizes. One is rectangular and another is cylindrical and we experimented with different dimensions for both the designs. The next step is to fabricate the soft actuators using these molds and a soft material called ecoflex.  
 The hardware part involves a microcontroller and designing the circuits for mosfets, solenoids. potentiometers, pump and pressure transducers.
 The assembly of solenoids and pump is as follows:
