@@ -40,7 +40,7 @@ We spent a lot of time of this project on designing and fabricating soft actuato
 
 Two designs of molds were modeled in SolidWorks and printed using MakerBot 5th generation 3D-printer in RPL. The first design is cylindrical and was modified from a bending actuator model on Soft Robotics Toolkit website [1]. To reduce the friction between soft material and the mold in the de-molding process, we purchased a half cylindrical aluminum rod and cut it into desired length instead of 3D-printing a rod. Figure.4 below illustrates the model of the cylindrical design not including the metal rod. A picture of the printed molds is shown in Figure.5. 
 
-![](https://github.com/shdlin1204/ESE-519-project-images/blob/master/Figure.4.png) 
+![](https://github.com/shdlin1204/ESE-519-project-images/blob/master/Figure.4.png)  
 Figure.4: model of cylindrical design
 
 ![](https://github.com/shdlin1204/ESE-519-project-images/blob/master/Figure.5.jpg)
@@ -48,7 +48,7 @@ Figure.5: printed cylindrical design
 
 The second design is rectangular. Due to the complexity of the cylindrical design and the wait time to get metal rod and mold release, we simplified the molds into only two pieces. This rectangular design does not require metal rod or mold release; however, it increases the area where soft pieces get stuck together by silicon epoxy, which also increases the chance of breaking under high pressure. The design was printed in two scales for testing: 10 cm and 8 cm in length. The model of this design and picture of printed molds are shown in Figure.6 and 7 below. 
 
-![](https://github.com/shdlin1204/ESE-519-project-images/blob/master/Figure.6.png) 
+![](https://github.com/shdlin1204/ESE-519-project-images/blob/master/Figure.6.png)  
 Figure.6: model of cylindrical design
 
 ![](https://github.com/shdlin1204/ESE-519-project-images/blob/master/Figure.7.jpg)
