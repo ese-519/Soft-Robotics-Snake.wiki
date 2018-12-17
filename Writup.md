@@ -12,7 +12,7 @@ The purpose of this project is to design, fabricate and test a six-segment snake
 The process of developing such a system can be divided into three parts: fabrication and mechanical prototyping, electronics, and software. 
 
 The overall system consists of the following components:
-A pump
+- A pump
 - 6 soft actuators
 - 3 common solenoids and 1 solenoid for each actuator
 - 1 potentiometer for each actuator
