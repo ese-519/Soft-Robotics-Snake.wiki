@@ -101,18 +101,26 @@ The following are our baseline and reach goals:
 
 ## Baseline goals:
 
-Fabricate soft actuators: Design and fabricate a working soft actuator by experimenting with different mold designs of different sizes and shapes developed in solidworks
-Control curvature of a soft actuator with a microcontroller and a pump:  Use the mosfets controlled by a microcontroller and associated software code with it to control the solenoid valves which in turn control the movement of air from the pump to the soft body. 
-Build soft actuator array with six segments, each of which can be individually actuated: Build an array of 6 soft actuators connected using tubing and control the curvature of each of them individually using their respective solenoids to control the air flow into them. 
-Manipulate the array to reach a certain point on a map using manual input: Introduce potentiometers to take user input and feed it into the microcontroller to control the amount of air getting into and out of the soft body from the pump.
+- Fabricate soft actuators
+Design and fabricate a working soft actuator by experimenting with different mold designs of different sizes and shapes developed in solidworks
+
+- Control curvature of a soft actuator with a microcontroller and a pump 
+Use the mosfets controlled by a microcontroller and associated software code with it to control the solenoid valves which in turn control the movement of air from the pump to the soft body. 
+
+- Build soft actuator array with five segments, each of which can be individually actuated 
+Build an array of five soft actuators connected using tubing and control the curvature of each of them individually using their respective solenoids to control the air flow into them. 
+
+- Manipulate the array to reach a certain point on a map using manual input 
+Introduce potentiometers to take user input and feed it into the microcontroller to control the amount of air getting into and out of the soft body from the pump.
 	
 We have achieved all the baseline goals. We are using an array of 5 soft actuators each of which can be individually actuated using a potentiometer to direct the entire actuator in a particular direction. 
 
 ## Reach Goals 
 
-Location sensing
+- Location sensing
 Location sensing can provide feedback to the system. 
-Inverse kinematics control
+
+- Inverse kinematics control
 Adding in inverse kinematics control to minimize human interaction with the system.
 
 We used pressure sensor to control to get the feedback from the system as to how much we need to move the actuator to make it orient it in a particular direction.
