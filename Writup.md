@@ -31,3 +31,30 @@ Figure.2: overall hardware
 Figure.3: a picture of hardware
 
 The software part involves writing the software to control the mosfets which in turn control the solenoids connected to each of the actuators, take reading from potentiometers to control the movement of soft actuators, and read the pressure sensor to control the actuators without human interaction.
+
+# Main Challenge: soft robotics fabrication
+
+We spent a lot of time of this project on designing and fabricating soft actuators. It was a great challenge for us to not only make the actuators airtight but also fabricate as many of them as possible because they can break easily under high pressure. The procedure of designing and fabricating the actuators are described in the following subsections.  
+
+## Mold Design
+
+Two designs of molds were modeled in SolidWorks and printed using MakerBot 5th generation 3D-printer in RPL. The first design is cylindrical and was modified from a bending actuator model on Soft Robotics Toolkit website [1]. To reduce the friction between soft material and the mold in the de-molding process, we purchased a half cylindrical aluminum rod and cut it into desired length instead of 3D-printing a rod. Figure.4 below illustrates the model of the cylindrical design not including the metal rod. A picture of the printed molds is shown in Figure.5. 
+
+![](https://github.com/shdlin1204/ESE-519-project-images/blob/master/Figure.4.png) 
+Figure.4: model of cylindrical design
+
+![](https://github.com/shdlin1204/ESE-519-project-images/blob/master/Figure.5.jpg)
+Figure.5: printed cylindrical design
+
+The second design is rectangular. Due to the complexity of the cylindrical design and the wait time to get metal rod and mold release, we simplified the molds into only two pieces. This rectangular design does not require metal rod or mold release; however, it increases the area where soft pieces get stuck together by silicon epoxy, which also increases the chance of breaking under high pressure. The design was printed in two scales for testing: 10 cm and 8 cm in length. The model of this design and picture of printed molds are shown in Figure.6 and 7 below. 
+
+![](https://github.com/shdlin1204/ESE-519-project-images/blob/master/Figure.6.png) 
+Figure.6: model of cylindrical design
+
+![](https://github.com/shdlin1204/ESE-519-project-images/blob/master/Figure.7.jpg)
+Figure.7: printed cylindrical design
+
+Sometimes the base of 3D-prints bends up using the makerbot at RPL. Because it is critical for the molds to fit into one piece in the end, especially for the cylindrical design, a lot of molds printed end up not useful. And also sometimes it is hard to remove raft from the prints. Thus we have many failed molds. We eventually found out that putting tapes on the 3D printer plate helps preventing bending of the base. 
+
+![](https://github.com/shdlin1204/ESE-519-project-images/blob/master/Figure.8.jpg)
+Figure.8: all printed molds
